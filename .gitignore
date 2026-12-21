@@ -1,0 +1,60 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Raw external datasets & personal enrollment photos
+datasets/
+dataset/*
+!dataset/README.md
+test_audio/
+
+# Runtime logs & generated recordings
+logs/
+recordings/
+evaluation_results/
+outputs/
+runs/
+temp/
+tmp/
+*.log
+*.db
+audio_evaluation_log.txt
+fusion_error.txt
+
+# Test/temporary media
+*.wav
+*.mp3
+*.mp4
+*.avi
+
+# Backup files
+*.bak*
+*.backup*
+*_backup*.py
+*_before_*.py
+
+# Archives & generated local caches
+models/*.zip
+models/tfhub_cache/
+models/yamnet_distress_train_cache.npz
+models/face_gallery_cache.npz
+
+# Tracked: face_enrollment/enroll.py, .streamlit/config.toml, models/yamnet.onnx,
+# models/yamnet/, models/vosk-model-small-en-us-0.15/, ONNX & MediaPipe assets.
